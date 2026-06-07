@@ -50,8 +50,8 @@ final class SettingsPage {
 						<label for="mm-per-page"><?php esc_html_e( 'Files per page', 'media-manager' ); ?></label>
 						<div>
 							<input type="number" id="mm-per-page" name="mm_items_per_page"
-								value="<?php echo esc_attr( $per_page ); ?>" min="1" max="2000" class="small-text">
-							<p class="mm-field-desc"><?php esc_html_e( 'Maximum files shown in the grid per folder (1–2000).', 'media-manager' ); ?></p>
+								value="<?php echo esc_attr( (string) $per_page ); ?>" min="1" max="2000" class="small-text">
+							<p class="mm-field-desc"><?php esc_html_e( 'Maximum files shown in the grid per folder (1-2000).', 'media-manager' ); ?></p>
 						</div>
 					</div>
 
