@@ -9,7 +9,7 @@ declare(strict_types=1);
 
 namespace Basecamp\Frontend;
 
-final class Frontend {
+class Frontend {
 
 	/**
 	 * Initialize hooks.

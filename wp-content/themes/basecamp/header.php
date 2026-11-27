@@ -9,11 +9,14 @@
 <script>var doc = window.document; doc.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + 'has-js enhanced';</script>
 
 <?php /* inject critical css inline */ ?>
-<?php // Basecamp_Frontend::output_critical_css( get_template_directory() . '/assets/css/build/inline-head.min.css' ); ?>
+<?php Basecamp_Frontend::output_critical_css( ABSPATH . 'assets/basecamp/css/build/critical-css.min.css', 'basecamp_critical_css' ); ?>
 
 <?php /* css files */ ?>
-<link rel="stylesheet" href="/assets/css/build/normalize.min.css" media="screen">
-<!-- <link rel="stylesheet" href="/assets/css/build/kaneism-base-layout.min.css" media="screen"> -->
+<!--<link rel="stylesheet" href="/assets/css/build/normalize.min.css" media="screen">
+ <link rel="stylesheet" href="/assets/css/build/kaneism-base-layout.min.css" media="screen"> -->
+
+<!-- <link rel="stylesheet" href="/assets/basecamp/css/build/dish-base-layout.min.css?v=1" media="screen">
+<link rel="stylesheet" href="/assets/basecamp/css/build/dish-global-layout.min.css?v=1" media="print" onload="this.onload=null;this.removeAttribute('media');" fetchpriority="high"> -->
 
 <?php /* favicon */ ?>
 <link rel="icon" href="/favicon.ico" sizes="any">

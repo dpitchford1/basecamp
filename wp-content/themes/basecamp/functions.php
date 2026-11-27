@@ -37,8 +37,7 @@ Basecamp_Settings::init();
 
 require_once __DIR__ . '/inc/frontend/class-basecamp-svg-icons.php';
 require_once __DIR__ . '/inc/frontend/class-basecamp-frontend.php';
-// Back-compat alias — header.php and template parts call Basecamp_Frontend:: directly.
-class_alias( 'Basecamp\Frontend\Frontend', 'Basecamp_Frontend' );
+require_once __DIR__ . '/inc/frontend/class-basecamp-frontend-compat.php';
 require_once __DIR__ . '/inc/frontend/remove-bloat.php';
 require_once __DIR__ . '/inc/frontend/class-basecamp-cookie-consent.php';
 require_once __DIR__ . '/inc/frontend/class-basecamp-toast.php';

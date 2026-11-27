@@ -21,6 +21,11 @@ basecamp.code-workspace
 *.DS_Store
 .vscode/
 .github/
+console.json
+/repomix-output.json
+*/upgrade/
+*/upgrade-temp-backup/
+/wp-cli.yml
 
 # Configuration
 wp-config.php
@@ -65,6 +70,16 @@ wp-config.php
 /wp-content/uploads/
 /wp-content/mu-pluginsX/
 
+# Assets
+/assets/_archive/
+/assets/css/_archive/
+/assets/fonts/
+/assets/css/build/
+/assets/css/core/
+/assets/css/scss/dish/
+/assets/css/scss/kaneism/
+/assets/css/scss/miconcept/
+
 # Log files
 *.log
 
@@ -82,3 +97,5 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+basecamp.local.crt
+basecamp.local.key
